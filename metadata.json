@@ -1,0 +1,7 @@
+{
+  "name": "GOR AZKA SPORT - Booking System",
+  "description": "Professional badminton court booking application for GOR AZKA SPORT with real-time persistent availability logic.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
